@@ -16,3 +16,5 @@
 - [API参考](api.md)
 
 本页面用于验证GitHub Actions自动部署。
+
+修改验证：2026-12-22 通过再次修改docs/index.md并推送，验证GitHub Actions自动重新部署。
